@@ -76,3 +76,4 @@ minimumReleaseAgeExclude:
   - nitro
   - rolldown
   - workflow
+trustLockfile: true
