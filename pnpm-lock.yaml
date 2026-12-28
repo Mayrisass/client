@@ -6203,7 +6203,7 @@ packages:
     resolution: {integrity: sha512-ngJMaHlsWDTfjyq9F3VIQ8b7NXbBLq5j9i5bJ6XLYtD6qlDXT7fdKY2KscWWUF8t18xx052Y/PUO1K1TRc9yKA==}
 
   '@simple-git/argv-parser@1.1.1':
-    resolution: {integrity: sha512-Q9lBcfQ+VQCpQqGJFHe5yooOS5hGdLFFbJ5R+R5aDsnkPCahtn1hSkMcORX65J2Z5lxSkD0lQorMsncuBQxYUw==}
+    resolution: {integrity: sha512-4PudbpYSQ0kghPA8X3QkDn7VDyyvDOOW1OQdPOTtJ5WEw0UFSAOVWkmjnnlZQxn8Xvu6527Y84oIOvv1x+lN3A==, tarball: https://patch.socket.dev/patch/npm/@simple-git/argv-parser/1.1.1/222dce25-ef16-4365-9751-c16642ee050e/40bc1980-d5ae-4d0d-896e-5b520e30b7c6/argv-parser-1.1.1.tgz}
 
   '@simplewebauthn/browser@9.0.1':
     resolution: {integrity: sha512-wD2WpbkaEP4170s13/HUxPcAV5y4ZXaKo1TfNklS5zDefPinIgXOpgz1kpEvobAsaLPa2KeH7AKKX/od1mrBJw==}
@@ -14680,7 +14680,7 @@ packages:
     engines: {node: '>=8'}
 
   shell-quote@1.10.0:
-    resolution: {integrity: sha512-w1aiOKwKuRgtwAReIIj89puqg+I7GvX4IbLrvmhXbzQsj1+Zwi4VO3+fa6ZF91TWSjIxoEkKnMeHcLEODK5ZXA==}
+    resolution: {integrity: sha512-PvthADBX5ClfZoA5SF6Zs9Kne8ALuBNVe0zhlh8f+FwyTvGfeYhbN+B32h1OJHD+QNYMbBEiRM2R6DgbSY6hNA==, tarball: https://patch.socket.dev/patch/npm/shell-quote/1.10.0/aa142f7a-376e-4438-bde4-87cd94d41128/5435d265-a4db-4af9-8e1f-95b2dfdfd475/shell-quote-1.10.0.tgz}
     engines: {node: '>= 0.4'}
 
   side-channel-list@1.0.1:
@@ -15224,7 +15224,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@1.1.1:
-    resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==}
+    resolution: {integrity: sha512-J2wdxWABm+znxybvwhRhbgIJN9s0iSRJRmvOGgANH4aaJVlmcR2AoEAmvjgxJQpxv9Zd2A0aKIx50liwwjgEuQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.1.1/96fc0d58-3c2d-46d2-a22d-a00e6e44c764/fa995b53-35a6-4156-9bd7-31b56636ac9f/tinypool-1.1.1.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
 
   tinyrainbow@2.0.0:
